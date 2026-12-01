@@ -1,12 +1,12 @@
 ---
-title: Privacy Policy — PROJECT CHAMBER
+title: Privacy Policy — NULL CHAMBER
 ---
 
-# Privacy Policy — PROJECT CHAMBER
+# Privacy Policy — NULL CHAMBER
 
-Last updated: 2026-11-29
+Last updated: 2026-12-01
 
-PROJECT CHAMBER ("the game") is made by Chamber Studio. This policy explains what data the game
+NULL CHAMBER ("the game", formerly PROJECT CHAMBER) is made by Chamber Studio. This policy explains what data the game
 handles and why.
 
 ## Data the game itself collects
@@ -68,11 +68,11 @@ Questions: projectchamber.help@gmail.com
 
 ---
 
-# 개인정보처리방침 — PROJECT CHAMBER
+# 개인정보처리방침 — NULL CHAMBER
 
-최종 수정일: 2026-11-29
+최종 수정일: 2026-12-01
 
-PROJECT CHAMBER(이하 "게임")는 Chamber Studio가 만들었습니다. 이 방침은 게임이 다루는 정보와 그 이유를 설명합니다.
+NULL CHAMBER(이하 "게임", 이전 이름 PROJECT CHAMBER)는 Chamber Studio가 만들었습니다. 이 방침은 게임이 다루는 정보와 그 이유를 설명합니다.
 
 ## 게임이 직접 수집하는 정보
 
